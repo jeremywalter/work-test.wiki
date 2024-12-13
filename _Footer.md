@@ -1,1 +1,1 @@
-Why is there a footer
+Why is there a footer https://github.com/dib-lab/cfde/wiki
