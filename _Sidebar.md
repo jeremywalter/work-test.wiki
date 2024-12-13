@@ -1,1 +1,10 @@
-What is this
+- [Home](./Home)
+- Onboarding
+    - [CFDE General](https://github.com/nih-cfde/organization/blob/master/infrastructure/OnboardingWorkflow.md)
+    - [CFDE Portal](./CFDE-Portal)
+    - [CFDE Coordinators](./CFDE-Coordinators)
+    - [Offboarding](https://github.com/nih-cfde/organization/blob/master/infrastructure/OffboardingWorkflow.md)
+- [CFDE-CC Deadlines](./CFDE-CC-Deadlines)
+- [CFDE Helpdesk](./CFDE-Helpdesk)
+- GitHub 
+    - [Maintainer Roster](./CFDE-GitHub)
